@@ -1,4 +1,4 @@
-## 安装
+## 1. 安装
 在安装Maven之前，您需要先安装JDK，安装JDK的步骤在此忽略。
 
 从Maven的官网（[http://mirror.bit.edu.cn/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip](http://mirror.bit.edu.cn/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip)）下载二进制归档包解压到合适的安装目录。
@@ -35,7 +35,7 @@ OS name: "windows 8.1", version: "6.3", arch: "amd64", family: "windows"
 ```
 运行命令输出Maven相关环境信息即表示安装配置成功。
 
-## 配置
+## 2. 配置
 
 由于Maven默认获取依赖的远程仓库地址使国外站点，为了保证访问速度，把默认的镜像地址切换到由阿里免费提供的镜像。为了自定义Maven下载依赖的本地存储仓库位置，也需要个性化配置。具体的配置文件在Maven目录下的`conf`文件夹里的`settings.xml`文件，修改以下内容：
 
