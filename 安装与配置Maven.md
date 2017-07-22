@@ -37,7 +37,7 @@ OS name: "windows 8.1", version: "6.3", arch: "amd64", family: "windows"
 
 ## 2. 配置
 
-由于Maven默认获取依赖的远程仓库地址使国外站点，为了保证访问速度，把默认的镜像地址切换到由阿里免费提供的镜像。为了自定义Maven下载依赖的本地存储仓库位置，也需要个性化配置。具体的配置文件在Maven目录下的`conf`文件夹里的`settings.xml`文件，修改以下内容：
+由于Maven默认获取依赖的远程仓库地址使国外站点，为了保证国内（China）访问速度，把默认的镜像地址切换到由阿里免费提供的镜像（如果您可以比较顺畅地访问国外站点，您可以忽略配置镜像步骤）。为了自定义Maven下载依赖的本地存储仓库位置，也需要个性化配置。具体的配置文件在Maven目录下的`conf`文件夹里的`settings.xml`文件，修改以下内容：
 
 把镜像指向阿里镜像：
 ```xml
@@ -53,8 +53,8 @@ OS name: "windows 8.1", version: "6.3", arch: "amd64", family: "windows"
 </mirror>
 ```
 
-把本地存储仓库指向自定义位置
+把本地存储仓库指向自定义位置（Windows上默认是下载到C盘中，积累久了会造成系统盘缓慢，可以把本地仓库转移到指定位置）
 
 ```xml
-<localRepository>/usr/local/repo</localRepository>
+<localRepository>D:\\maven_repo</localRepository>
 ```
